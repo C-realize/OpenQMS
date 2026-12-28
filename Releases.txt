@@ -1,5 +1,8 @@
 OpenQMS.net
 
+Release 1.4.1
+- Migrate from .NET 8.0 to 10.0
+
 Release 1.4.0
 - Add new menu items
 - Add in-app instructions
